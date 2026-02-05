@@ -22,5 +22,138 @@ button {
     color: white;
     border: none;
 }
+/* Modern Google-style Font & Reset */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Container for the whole page */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Heading styles */
+h2 {
+    color: #1a73e8;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* The Box Layout (for Login/Add/Edit forms) */
+.box {
+    width: 400px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+/* Form Inputs */
+input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box; /* Ensures padding doesn't break width */
+    transition: border 0.3s ease;
+}
+
+input:focus {
+    border-color: #1a73e8;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1);
+}
+
+/* Modern Buttons */
+button, .btn-primary {
+    width: 100%;
+    padding: 13px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #1557b0;
+}
+
+/* Dashboard Table Styles */
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden; /* Rounds the table corners */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #5f6368;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 2px solid #eee;
+}
+
+td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover {
+    background-color: #f1f8ff; /* Subtle blue highlight on hover */
+}
+
+/* Status Badges */
+.status-cell {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* Links & Actions */
+a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.delete-link {
+    color: #d93025;
+}
+
+/* Search Bar customization */
+#searchInput {
+    width: 100%;
+    max-width: 400px;
+    background: white url('https://cdn-icons-png.flaticon.com/512/149/149852.png') no-repeat 15px center;
+    background-size: 15px;
+    padding-left: 45px;
+}
 
 
